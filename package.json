@@ -1,6 +1,6 @@
-"homepage": "https://parshant-creator.github.io/dairyNoteBook",
-"predeploy": "npm run build",
-"deploy": "gh-pages -d build",
+  {"homepage": "https://parshant-creator.github.io/dairyNoteBook",
+  "predeploy": "npm run build",
+  "deploy": "gh-pages -d build"},
 {
   "name": "function",
   "private": true,
